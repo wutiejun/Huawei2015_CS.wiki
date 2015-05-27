@@ -1,5 +1,7 @@
 ## 如何安装虚拟机
 
+下一篇：[配置虚拟机增强功能，与主机共享目录](https://github.com/wutiejun/Huawei2015_CS/wiki/How_To_Share_Folder_With_Host)
+
 在挑战赛的官方文档中，已经有一个详细的说明了，这里我自己安装时，截了些图，主要是做主机与虚拟机的共享使用，顺便也一起发出来。
 
 #### 安装虚拟机：
@@ -35,4 +37,9 @@
 
     * 如果网络配置还有其它问题，请百度一下。
 
-下一篇：配置虚拟机增强功能，与主机共享目录
+#### 常见错误：
+
+* 无法启动一个虚拟机：<br>
+![](https://raw.githubusercontent.com/wutiejun/Huawei2015_CS/master/images/error_001.png) 
+
+解决办法：[百度一下](http://tieba.baidu.com/p/3369724797)
