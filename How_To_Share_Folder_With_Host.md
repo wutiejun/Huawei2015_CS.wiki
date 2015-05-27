@@ -1,5 +1,7 @@
 # 虚拟机通过增强功能与主机共享目录
 
+上一篇：[如何安装虚拟机](https://github.com/wutiejun/Huawei2015_CS/wiki/How_To_Setup_VB)
+
 虚拟机安装完成以后（[安装过程](https://github.com/wutiejun/Huawei2015_CS/wiki/How_To_Setup_VB)），可以通过VirtualBox自带的增强功能，直接将主机与虚拟共享目录。
 
 #### 安装VB的增强功能来与主机共享目录
